@@ -69,10 +69,11 @@ Message:
         ]
 
         for chunk in chunks:
-            await message.reply_text(
-                chunk,
-                allow_sending_without_reply=True
-            )
+            await context.bot.send_message(
+    chat_id=message.chat_id,
+    text=chunk,
+    message_thread_id=message.message_thread_id
+)
 
     except Exception:
         logging.exception("Translation failed")
