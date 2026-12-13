@@ -1,2 +1,9 @@
+[project]
+name = "telegram-chinese-translator"
+version = "1.0.0"
+dependencies = [
+    "google-genai>=1.0.0"
+]
+
 [tool.vercel]
 entrypoint = "api.webhook:handler"
